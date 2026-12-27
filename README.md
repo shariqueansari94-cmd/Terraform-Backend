@@ -11,3 +11,6 @@ This project demonstrates Terraform configuration for an Azure Storage Account-b
 
 ## Purpose
 To learn Terraform backend configuration and Git-based version control.
+
+## Learning Status
+Currently learning Git branching and remote repository management.
